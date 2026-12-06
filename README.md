@@ -30,7 +30,7 @@ This is the central community hub for the **Hyperfocus** ecosystem. It showcases
 *   **Framework**: Next.js 14+ (App Router)
 *   **Styling**: Tailwind CSS v4
 *   **Data**: JSON-based Registry (Zero-DB)
-*   **Deployment**: Vercel
+*   **Deployment**: Vercel (see [docs/DEPLOY.md](docs/DEPLOY.md))
 
 ## 🤝 Contributing
 
